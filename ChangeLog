@@ -4,6 +4,11 @@
 ! - Bug fixed
 # - Added feature or changes
 
+2.3.2 2026-11-27 (tag "v2.3.2")
+-------------------------------
+#remove incorrect JMSG_CONFIRMREQ and JMSG_CONFIRMREQ conversion for JAM (backport from husky)
+#speed up for huge deletion from JAM (backport from husky)
+
 2.3.1 2026-04-25 (tag "v2.3.1")
 -------------------------------
 # Michael Dukelsky (https://github.com/dukelsky/rntrack/) doesn't support RNTrack anymore. I moved all his patches to my (https://github.com/vasilyevmax/rntrack/) fork.
