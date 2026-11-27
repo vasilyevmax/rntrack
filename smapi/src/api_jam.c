@@ -2311,11 +2311,6 @@ static dword Jam_JamAttrToMsg(MSGH * msgh)
         attr |= MSGORPHAN;
     }
 
-    if(msgh->Hdr.Attribute & JMSG_CONFIRMREQ)
-    {
-        attr |= MSGCPT;
-    }
-
     if(msgh->Hdr.Attribute & JMSG_LOCKED)
     {
         attr |= MSGLOCKED;
@@ -2406,11 +2401,6 @@ static dword Jam_MsgAttrToJam(XMSG * msg)
     if(msg->attr & MSGORPHAN)
     {
         attr |= JMSG_ORPHAN;
-    }
-
-    if(msg->attr & MSGCPT)
-    {
-        attr |= JMSG_CONFIRMREQ;
     }
 
     if(msg->attr & MSGLOCKED)
