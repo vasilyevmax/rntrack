@@ -1,5 +1,5 @@
 Name: rntrack
-Version: 2.3.2
+Version: 2.3.3
 Release: 1%{?dist}
 Group: Applications/FTN
 Summary: RNtrack - a FTN netmail tracker

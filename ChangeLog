@@ -4,11 +4,14 @@
 ! - Bug fixed
 # - Added feature or changes
 
+2.3.3 2026-11-28 (tag "v2.3.3")
 -------------------------------
 ! use native Direct, Immediate and Locked attributes in JAM and Squish
 ! fix Direct flag for MSG
-! fix empty MSGFlags by Filipp Kulin
+! fix empty MSGFlags
 ! fix buffer overflow on Squish creation
+! fix reading packed messages with too long strings
+! limit FromName, ToName and Subject of messages
 
 2.3.2 2026-11-27 (tag "v2.3.2")
 -------------------------------
