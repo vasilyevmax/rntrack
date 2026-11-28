@@ -440,7 +440,7 @@ static int AddMsgFlags(Template * Tpl)
 
     if(Tpl->From != NULL)
     {
-        sprintf(Buff, "%s", Tpl->From->FlagsToStr(Buff));
+        Tpl->From->FlagsToStr(Buff);
     }
     else
     {
