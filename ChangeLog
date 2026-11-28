@@ -4,10 +4,16 @@
 ! - Bug fixed
 # - Added feature or changes
 
+-------------------------------
+! use native Direct, Immediate and Locked attributes in JAM and Squish
+! fix Direct flag for MSG
+! fix empty MSGFlags by Filipp Kulin
+! fix buffer overflow on Squish creation
+
 2.3.2 2026-11-27 (tag "v2.3.2")
 -------------------------------
-#remove incorrect JMSG_CONFIRMREQ and JMSG_CONFIRMREQ conversion for JAM (backport from husky)
-#speed up for huge deletion from JAM (backport from husky)
+! remove incorrect JMSG_CONFIRMREQ and JMSG_CONFIRMREQ conversion for JAM (backport from husky)
+# speed up for huge deletion from JAM (backport from husky)
 
 2.3.1 2026-04-25 (tag "v2.3.1")
 -------------------------------
