@@ -1666,6 +1666,7 @@ cMSG & cMSG::operator =(const cMSG & m)
     fKillSent    = m.fKillSent;
     fLocal       = m.fLocal;
     fHold        = m.fHold;
+    fNotUsed     = m.fNotUsed;
     fFileRequest = m.fFileRequest;
     fRRQ     = m.fRRQ;
     fIRR     = m.fIRR;
